@@ -1,0 +1,5 @@
+{% extends "admin/index.html" %}
+{% block content %}
+{% if perms.letters.view_event %}<p><a class="button" href="{% url 'pilot' %}">查看兩週問答實驗</a></p>{% endif %}
+{{ block.super }}
+{% endblock %}

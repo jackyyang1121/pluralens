@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: pluralens
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a local POSTGRES_PASSWORD}
+      POSTGRES_DB: pluralens
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pluralens_data:/var/lib/postgresql/data
+volumes:
+  pluralens_data:

@@ -1,0 +1,672 @@
+@media (max-width: 1140px) {
+  .wrap,
+  .narrow {
+    width: calc(100% - 72px);
+  }
+  .narrow {
+    width: min(770px, calc(100% - 72px));
+  }
+  nav {
+    gap: 26px;
+  }
+  .hero {
+    min-height: 340px;
+  }
+  .heroBody {
+    width: 46%;
+    padding: 30px 0 31px 4.4%;
+  }
+  .heroArt {
+    width: 68%;
+    mask-image: linear-gradient(to right, transparent 4%, #000 32%);
+  }
+  .heroBody > p {
+    max-width: 360px;
+  }
+  .grid {
+    gap: 17px;
+  }
+  .card {
+    padding: 21px 20px 10px;
+  }
+  .card h3 {
+    font-size: 20px;
+  }
+  .card .stamp {
+    width: 49px;
+    height: 56px;
+    top: 16px;
+    right: 17px;
+  }
+  .card .stamp svg {
+    width: 56px;
+  }
+  .meta {
+    gap: 8px;
+  }
+  .compact {
+    width: 100%;
+  }
+}
+@media (max-width: 960px) {
+  .wrap {
+    width: calc(100% - 56px);
+  }
+  .topInner {
+    height: 68px;
+  }
+  .brand {
+    font-size: 29px;
+    gap: 7px;
+  }
+  .brand img {
+    width: 34px;
+  }
+  nav {
+    gap: 17px;
+  }
+  nav a {
+    font-size: 15px;
+    gap: 7px;
+  }
+  .utils {
+    gap: 4px;
+  }
+  .avatar {
+    margin-left: 4px;
+    padding-left: 13px;
+    gap: 6px;
+  }
+  .heroBody {
+    width: 49%;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+  .heroArt {
+    width: 64%;
+    background-position: 79% center;
+    mask-image: linear-gradient(to right, transparent 2%, #000 35%);
+  }
+  .heroMeta {
+    gap: 10px;
+  }
+  .heroActions {
+    gap: 18px;
+  }
+  .heroActions .primary {
+    padding-inline: 22px;
+  }
+  .heroBody > p {
+    font-size: 15px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .card .stamp {
+    width: 54px;
+    height: 62px;
+    right: 22px;
+  }
+  .card {
+    padding: 23px 23px 9px;
+    min-height: 278px;
+  }
+  .compact {
+    width: 100%;
+  }
+}
+@media (max-width: 760px) {
+  .wrap,
+  .narrow {
+    width: calc(100% - 36px);
+  }
+  body {
+    padding-bottom: calc(104px + env(safe-area-inset-bottom));
+  }
+  .topInner {
+    height: 62px;
+  }
+  .top nav {
+    position: fixed;
+    z-index: 6;
+    bottom: 0;
+    inset-inline: 0;
+    transform: none;
+    height: auto;
+    background: #fffefbf7;
+    backdrop-filter: blur(12px);
+    border-top: 1px solid #dedfd6;
+    padding: 7px 0 calc(7px + env(safe-area-inset-bottom));
+    justify-content: space-evenly;
+    gap: 0;
+  }
+  nav a {
+    flex-direction: column;
+    gap: 3px;
+    font-size: 12px;
+    width: 29%;
+    height: 50px;
+    justify-content: center;
+  }
+  nav a[aria-current]:after {
+    display: none;
+  }
+  nav a svg {
+    height: 23px;
+    width: 23px;
+  }
+  nav a[aria-current] svg {
+    stroke-width: 2.25;
+  }
+  .utils {
+    gap: 2px;
+  }
+  .utils > .icon svg {
+    width: 20px;
+    height: 20px;
+  }
+  .avatar {
+    padding-left: 11px;
+  }
+  .avatar i {
+    width: 32px;
+    height: 32px;
+  }
+  .avatar svg {
+    display: none;
+  }
+  .brand {
+    font-size: 27px;
+  }
+  .brand img {
+    width: 33px;
+  }
+  .hero {
+    min-height: 310px;
+  }
+  .heroBody {
+    width: 53%;
+    padding-left: 5%;
+  }
+  .hero h1 {
+    font-size: 29px;
+    margin: 15px 0 10px;
+  }
+  .heroArt {
+    width: 62%;
+    mask-image: linear-gradient(to right, transparent 3%, #000 44%);
+  }
+  .heroActions {
+    gap: 15px;
+    margin-top: 20px;
+  }
+  .heroActions .primary {
+    font-size: 14px;
+    padding: 0 17px;
+    min-height: 43px;
+  }
+  .readLink {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .heroMeta {
+    gap: 8px;
+  }
+  .heroMeta strong,
+  .location {
+    font-size: 13px;
+  }
+  .carousel {
+    bottom: 16px;
+    right: 16px;
+    gap: 8px;
+  }
+  .carousel .icon {
+    width: 33px;
+    height: 33px;
+  }
+  .world {
+    padding-top: 19px;
+  }
+  .toolbar {
+    margin: 16px 0 18px;
+  }
+  .tabs {
+    gap: 23px;
+  }
+  .tabs button {
+    font-size: 15px;
+    padding: 12px 0 13px;
+  }
+  .filter {
+    padding: 8px 12px;
+    gap: 6px;
+    font-size: 13px;
+    margin: 0;
+  }
+  .grid {
+    gap: 14px;
+  }
+  .card {
+    padding: 20px 19px 9px;
+  }
+  .card .stamp {
+    width: 46px;
+    height: 53px;
+    top: 15px;
+    right: 17px;
+  }
+  .card h3 {
+    font-size: 19px;
+  }
+  .toast {
+    bottom: calc(84px + env(safe-area-inset-bottom));
+    font-size: 14px;
+  }
+  .narrow {
+    padding-top: 14px;
+  }
+  .paper {
+    padding: 25px;
+  }
+  .paperActions {
+    gap: 6px;
+  }
+  .paper > .stamp,
+  .letterhead > .stamp {
+    width: 50px;
+    height: 58px;
+  }
+  .question h1 {
+    font-size: 26px;
+    clear: both;
+    padding-top: 9px;
+  }
+  .prose {
+    font-size: 16px;
+    line-height: 1.95;
+  }
+  .inbox {
+    padding-top: 26px;
+  }
+  .inboxList {
+    padding: 0 15px;
+  }
+  .notice > button:first-child {
+    gap: 10px;
+    font-size: 14px;
+  }
+  .notice button > small {
+    font-size: 11px;
+  }
+  .notice {
+    gap: 6px;
+  }
+  .inbox .tabs {
+    margin: 14px 0;
+  }
+  .compact {
+    width: 100%;
+    padding: 0;
+  }
+}
+@media (max-width: 630px) {
+  .hero > .counter {
+    right: 16px;
+    top: 14px;
+    background: transparent;
+    box-shadow: none;
+    min-height: 40px;
+    padding: 0 6px;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .hero > .counter svg {
+    width: 17px;
+  }
+  .heroMeta {
+    padding-right: 53px;
+  }
+  :root[lang='en'] .heroMeta .location,
+  :root[lang='en'] .heroMeta i {
+    display: none;
+  }
+  .hero {
+    align-items: flex-start;
+    border-radius: 17px;
+    min-height: 0;
+    display: block;
+    padding-bottom: clamp(115px, 32vw, 162px);
+  }
+  .hero:before {
+    background: linear-gradient(170deg, #fff6e3, #fef2d7);
+  }
+  .heroArt {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2.25;
+    inset: auto 0 0 0;
+    mask-image: linear-gradient(180deg, transparent 0%, #000 46%);
+    background-position: center bottom;
+  }
+  .heroBody {
+    width: 100%;
+    padding: 23px 24px 0;
+  }
+  .heroMeta {
+    gap: 11px;
+  }
+  .heroMeta strong {
+    font-size: 14px;
+  }
+  .hero h1 {
+    font-size: clamp(27px, 7.9vw, 33px);
+    line-height: 1.42;
+    margin: 13px 0 9px;
+    letter-spacing: 0.03em;
+  }
+  .heroBody > p {
+    max-width: 100%;
+    line-height: 1.7;
+    font-size: 14px;
+    letter-spacing: 0.015em;
+  }
+  .heroActions {
+    gap: 20px;
+    margin-top: 16px;
+  }
+  :root:is([lang='ja'], [lang='en']) .hero h1 {
+    font-size: clamp(22px, 6.5vw, 28px);
+  }
+  :root[lang='en'] .heroActions {
+    gap: 13px;
+  }
+  :root[lang='en'] .heroActions .primary {
+    padding-inline: 15px;
+    letter-spacing: 0;
+  }
+  :root[lang='en'] .readLink {
+    letter-spacing: 0;
+  }
+  :root[lang='en'] .heroMeta strong {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .heroActions .primary {
+    padding-inline: 20px;
+  }
+  .carousel {
+    bottom: 12px;
+    right: 13px;
+  }
+  .carousel .icon {
+    width: 31px;
+    height: 31px;
+  }
+  .carousel svg {
+    width: 18px;
+    height: 18px;
+  }
+  .toolbar {
+    margin: 13px 0 15px;
+  }
+  .tabs {
+    gap: 22px;
+  }
+  .tabs button {
+    letter-spacing: 0.01em;
+  }
+  .filter {
+    padding: 10px 5px;
+    border: 0;
+    background: none;
+  }
+  .filter span,
+  .filter svg:last-of-type {
+    display: none;
+  }
+  .filter svg:first-child {
+    width: 19px;
+    height: 19px;
+  }
+  .clearTopic {
+    display: flex;
+    margin: -6px 0 7px;
+  }
+  .grid,
+  .compact .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+  .card {
+    min-height: 0;
+    padding: 21px 22px 8px;
+    border-radius: 15px;
+  }
+  .cardTop {
+    min-height: 49px;
+  }
+  .card .stamp {
+    width: 51px;
+    height: 59px;
+    top: 15px;
+    right: 20px;
+  }
+  .card h3 {
+    font-size: 20px;
+    margin: 5px 0 8px;
+  }
+  .card > p {
+    font-size: 14px;
+    margin-bottom: 17px;
+  }
+  .cardBottom {
+    padding-top: 5px;
+  }
+  .cardBottom .counter {
+    min-height: 42px;
+  }
+  .card h3 a:after {
+    bottom: 55px;
+  }
+  .narrow > .back {
+    margin-bottom: 9px;
+  }
+  .paper {
+    padding: 23px 20px;
+    border-radius: 15px;
+  }
+  .paperActions {
+    gap: 3px;
+    padding-top: 12px;
+  }
+  .paperActions > .icon {
+    width: 34px;
+  }
+  .paperActions .primary {
+    font-size: 14px;
+    padding-inline: 15px;
+    gap: 6px;
+    min-height: 40px;
+  }
+  .paperActions .counter {
+    gap: 5px;
+    margin-right: 1px;
+  }
+  .paperActions .textBtn {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .question h1 {
+    font-size: 24px;
+  }
+  .letterhead h2 {
+    font-size: 20px;
+    margin-top: 13px;
+    clear: both;
+    padding-top: 6px;
+  }
+  .letterhead .meta {
+    gap: 6px;
+  }
+  .prose {
+    margin: 18px 0;
+  }
+  .letterBar h2 {
+    font-size: 18px;
+  }
+  .pageBtns {
+    gap: 10px;
+    font-size: 14px;
+  }
+  .entryTitle {
+    gap: 12px;
+  }
+  .entryTitle textarea {
+    font-size: 21px;
+  }
+  .pickStamp .stamp {
+    width: 43px;
+    height: 50px;
+  }
+  .pickStamp {
+    gap: 7px;
+  }
+  .choices {
+    gap: 7px;
+  }
+  .choices button {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+  .fields {
+    gap: 10px;
+  }
+  .fields select,
+  .fields input {
+    padding: 9px;
+  }
+  dialog.sheet {
+    max-width: 100%;
+    margin: auto 0 0;
+    border-radius: 20px 20px 0 0;
+    max-height: 93dvh;
+  }
+  dialog.sheet > section {
+    padding: 19px 21px calc(24px + env(safe-area-inset-bottom));
+  }
+  .sheet header h2 {
+    font-size: 21px;
+  }
+  .settings {
+    font-size: 14px;
+  }
+  .settings select {
+    padding: 8px 10px;
+  }
+  .askPaper h1,
+  .inbox h1,
+  .pageTitle h1 {
+    font-size: 24px;
+  }
+  .inbox .tabs {
+    gap: 20px;
+  }
+  .inboxList {
+    padding: 0 12px;
+  }
+  .notice > button:first-child > svg {
+    width: 31px;
+    height: 31px;
+    padding: 6px;
+  }
+}
+@media (max-width: 374px) {
+  .wrap,
+  .narrow {
+    width: calc(100% - 24px);
+  }
+  .compact {
+    width: 100%;
+  }
+  .brand {
+    gap: 3px;
+    font-size: 24px;
+  }
+  .brand img {
+    width: 28px;
+  }
+  .heroBody {
+    padding: 19px 17px 0;
+  }
+  .heroMeta {
+    gap: 7px;
+    padding-right: 49px;
+  }
+  .heroMeta .location svg {
+    display: none;
+  }
+  .hero > .counter {
+    top: 10px;
+    right: 10px;
+  }
+  :root[lang='ja'] .heroActions {
+    gap: 10px;
+  }
+  :root[lang='ja'] .heroActions .primary {
+    padding-inline: 12px;
+  }
+  .heroActions {
+    gap: 13px;
+  }
+  .tabs {
+    gap: 15px;
+  }
+  .tabs button {
+    font-size: 14px;
+  }
+  .heroActions .primary {
+    padding-inline: 16px;
+  }
+  .readLink {
+    font-size: 13px;
+  }
+  .paper {
+    padding: 21px 15px;
+  }
+  .paperActions .primary {
+    padding: 0 10px;
+  }
+  .card {
+    padding-inline: 18px;
+  }
+  .meta {
+    gap: 6px;
+  }
+  :root[lang='en'] .heroMeta .location,
+  .heroActions .readLink svg {
+    display: none;
+  }
+  :root[lang='en'] .heroActions {
+    gap: 10px;
+  }
+  :root[lang='en'] .heroActions .primary {
+    padding-inline: 11px;
+  }
+  :root[lang='en'] .tabs {
+    gap: 10px;
+  }
+  :root[lang='en'] .filter {
+    padding-inline: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

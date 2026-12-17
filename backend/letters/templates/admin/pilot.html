@@ -1,0 +1,37 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<div style="max-width: 960px">
+  <form method="get">
+    <label>第一天 <input name="start" type="date" required value="{{ start }}" max="{{ today }}"></label>
+    <button type="submit" class="button">查看報表</button>
+    <a style="margin-left:1rem" href="?start={{ start }}&amp;format=json">完整 JSON</a>
+  </form>
+  <p>台北時間 {{ start }} 至 {{ last|date:"Y-m-d" }} {% if not data.complete %} · 觀察期尚未結束{% endif %}</p>
+  <p>{{ data.supply.questions }} 個問題，{{ data.supply.unique_writers }} 位回信者，{{ data.supply.letters }} 封回信。分享連結帶來 {{ data.curiosity.shared_link_visits }} 次造訪。未納入示例問答與已撤回的內容。</p>
+  <div class="module">
+    <h2>每題在 24 小時內獲得幾個人的回信</h2>
+    <p>仍在等待滿 24 小時的 {{ data.supply.pending_24h }} 題暫不計入。</p>
+    <table style="width:100%">
+      <thead><tr><th>範圍</th><th>0 人</th><th>1 人</th><th>2 人</th><th>3 人以上</th></tr></thead>
+      <tbody>{% for title, values in coverage %}<tr><th>{{ title }}</th>{% for value in values.values %}<td>{{ value }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  <div class="module">
+    <h2>閱讀、互動與回訪</h2>
+    <table style="width:100%">
+      <thead><tr><th>行為</th><th>發生數</th><th>分母</th><th>比例</th></tr></thead>
+      <tbody>{% for name,n,total,percent in rows %}<tr><th>{{ name }}</th><td>{{ n }}</td><td>{{ total }}</td><td>{{ percent }}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  <div class="module">
+    <h2>回信邀請</h2>
+    <p>A 為一般邀請，B 為附配對理由的邀請。共有 {{ data.invites.questions_in_both_arms }} 題兩組都收到，{{ data.invites.no_invite }} 題未送出邀請。回信率分母只計送達滿 24 小時的邀請。</p>
+    <div style="overflow-x:auto">
+    <table style="width:100%">
+      <thead><tr><th>組別</th><th>送達</th><th>打開</th><th>略過</th><th>起草</th><th>24 小時回信</th><th>確認切題</th></tr></thead>
+      <tbody>{% for arm,row in data.invites.arms.items %}<tr><th>{{ arm }}</th><td>{{ row.delivered }}</td><td>{{ row.opened }}</td><td>{{ row.skipped }}</td><td>{{ row.drafted }}</td><td>{{ row.reply_rate.n }} / {{ row.reply_rate.of }}</td><td>{{ row.qualified_rate.n }} / {{ row.qualified_rate.of }}</td></tr>{% empty %}<tr><td colspan="7">尚無邀請紀錄</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </div>
+  <p>讀到末段是畫面曝光的近似值。心數、感謝和評讀結果分別保存。各語言與留言習慣的分層、待評讀、意見分歧及各事件總數可查看完整 JSON。</p>
+</div>
+{% endblock %}
